@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="200.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.algebra.projekt2.controllers.LoginController">
+    <children>
+        <Label layoutX="150.0" layoutY="52.0" text="Korisnicko ime:" />
+        <Label layoutX="187.0" layoutY="102.0" text="Lozinka:" />
+        <Button layoutX="258.0" layoutY="145.0" mnemonicParsing="false" onAction="#handelRegistration" text="Registracija" />
+        <Button layoutX="356.0" layoutY="145.0" mnemonicParsing="false" onAction="#handleLogin" text="Prijava" />
+        <TextField fx:id="usernameField" layoutX="258.0" layoutY="48.0" />
+        <PasswordField fx:id="passwordField" layoutX="258.0" layoutY="98.0" />
+    </children>
+</AnchorPane>

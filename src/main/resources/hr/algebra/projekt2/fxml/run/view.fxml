@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.algebra.projekt2.controllers.run.RunViewController">
+    <fx:include source="../menu.fxml" />
+   <Label style="-fx-font-size: 16; -fx-font-weight: bold;" text="Runs List" />
+
+      <TableView fx:id="tableView" prefHeight="391.0" prefWidth="600.0">
+        <columns>
+          <TableColumn fx:id="skaterCol" prefWidth="104.00006103515625" text="Skater" />
+          <TableColumn fx:id="nameCol" prefWidth="126.39996337890625" text="Name" />
+         <TableColumn fx:id="dateCol" minWidth="3.20001220703125" prefWidth="102.39996337890625" text="Date" />
+         <TableColumn fx:id="tricksCol" prefWidth="268.79998779296875" text="Trick order" />
+        </columns>
+      </TableView>
+
+</VBox>

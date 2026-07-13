@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<skater>
+    <birthDate>1999-02-27T00:00:00+01:00</birthDate>
+    <competitions>
+        <date>2025-09-02T00:00:00+02:00</date>
+        <id>2</id>
+        <location>Split, Hrvatska</location>
+        <name>Adria Skate Cup</name>
+    </competitions>
+    <id>3</id>
+    <name>Marko Babić</name>
+    <nationality>Hrvatska</nationality>
+    <nickname>Baka</nickname>
+    <stance>regular</stance>
+    <tricks>
+        <id>1</id>
+        <name>Ollie</name>
+    </tricks>
+    <tricks>
+        <id>2</id>
+        <name>Kickflip</name>
+    </tricks>
+    <tricks>
+        <id>6</id>
+        <name>Pop Shuvit</name>
+    </tricks>
+</skater>

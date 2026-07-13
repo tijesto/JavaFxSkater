@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="700.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.algebra.projekt2.controllers.skater.SkaterAddController">
+   <children>
+      <Label layoutX="172.0" layoutY="43.0" text="Name" />
+      <Label layoutX="145.0" layoutY="84.0" text="Nickname" />
+      <Label layoutX="163.0" layoutY="118.0" text="Stance" />
+      <Label layoutX="146.0" layoutY="159.0" text="Birth date" />
+      <Label layoutX="143.0" layoutY="197.0" text="Nationality" />
+      <Label layoutX="165.0" layoutY="238.0" text="Photo" />
+      <Label layoutX="35.0" layoutY="272.0" text="Tricks" />
+      <Label layoutX="287.0" layoutY="272.0" text="Skate Parks" />
+      <Label layoutX="32.0" layoutY="436.0" text="Brands" />
+      <Label layoutX="290.0" layoutY="436.0" text="Compentitions" />
+      <TextField fx:id="nameField" layoutX="243.0" layoutY="39.0" />
+      <TextField fx:id="nicknameField" layoutX="243.0" layoutY="80.0" />
+      <TextField fx:id="nationalityField" layoutX="242.0" layoutY="193.0" />
+      <TextField fx:id="photoField" layoutX="242.0" layoutY="234.0" />
+      <ComboBox fx:id="stanceComboBox" layoutX="242.0" layoutY="114.0" prefWidth="150.0" />
+      <DatePicker fx:id="dateField" layoutX="242.0" layoutY="155.0" />
+      <Button layoutX="448.0" layoutY="598.0" mnemonicParsing="false" onAction="#handleAdd" prefWidth="60.0" text="Add" />
+      <ListView fx:id="tricksListView" layoutX="81.0" layoutY="272.0" prefHeight="117.0" prefWidth="200.0" />
+      <ListView fx:id="skateParksListView" layoutX="372.0" layoutY="272.0" prefHeight="117.0" prefWidth="200.0" />
+      <ListView fx:id="brandsListView" layoutX="81.0" layoutY="436.0" prefHeight="117.0" prefWidth="200.0" />
+      <ListView fx:id="competitionsListView" layoutX="372.0" layoutY="436.0" prefHeight="117.0" prefWidth="200.0" />
+   </children>
+</AnchorPane>

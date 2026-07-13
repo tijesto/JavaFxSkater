@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.algebra.projekt2.controllers.run.RunAddController">
+   <children>
+      <ComboBox fx:id="skaterComboBox" layoutX="262.0" layoutY="90.0" prefWidth="150.0" />
+      <Label layoutX="192.0" layoutY="94.0" text="Skater" />
+      <Button layoutX="274.0" layoutY="332.0" mnemonicParsing="false" onAction="#handleAddRun" text="Create" />
+      <Label fx:id="dragLabel" layoutX="272.0" layoutY="273.0" onDragDropped="#handleDragDrop" onDragOver="#handleDragOver" text="Drag Here" />
+      <Label layoutX="193.0" layoutY="49.0" text="Name" />
+      <TextField fx:id="nameField" layoutX="263.0" layoutY="45.0" />
+      <Text layoutX="72.0" layoutY="205.0" onDragDetected="#handleDragDetection" strokeType="OUTSIDE" strokeWidth="0.0" text="Ollie" />
+      <Text layoutX="139.0" layoutY="205.0" onDragDetected="#handleDragDetection" strokeType="OUTSIDE" strokeWidth="0.0" text="Kickflip" />
+      <Text layoutX="221.0" layoutY="205.0" onDragDetected="#handleDragDetection" strokeType="OUTSIDE" strokeWidth="0.0" text="Heelflip" />
+      <Text layoutX="305.0" layoutY="205.0" onDragDetected="#handleDragDetection" strokeType="OUTSIDE" strokeWidth="0.0" text="50-50 Grind" />
+      <Text layoutX="412.0" layoutY="205.0" onDragDetected="#handleDragDetection" strokeType="OUTSIDE" strokeWidth="0.0" text="Boardslide" />
+      <Text layoutX="506.0" layoutY="205.0" onDragDetected="#handleDragDetection" strokeType="OUTSIDE" strokeWidth="0.0" text="Pop shuvit" />
+   </children>
+</AnchorPane>

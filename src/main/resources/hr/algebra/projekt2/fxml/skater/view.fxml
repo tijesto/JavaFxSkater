@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.algebra.projekt2.controllers.skater.SkaterViewController">
+    <fx:include source="../menu.fxml" />
+   <Label style="-fx-font-size: 16; -fx-font-weight: bold;" text="Skater List" />
+   <TextField fx:id="searchField" maxWidth="500.0" promptText="Search by name">
+      <VBox.margin>
+         <Insets bottom="10.0" />
+      </VBox.margin></TextField>
+   <TableView fx:id="tableView" prefHeight="428.0" prefWidth="1000.0">
+     <columns>
+       <TableColumn fx:id="nameCol" prefWidth="112.79998475313187" text="Name" />
+       <TableColumn fx:id="nicknameCol" prefWidth="92.0" text="Nickname" />
+         <TableColumn fx:id="stanceCol" prefWidth="71.0" text="Stance" />
+         <TableColumn fx:id="birthDateCol" prefWidth="81.0" text="Birth Date" />
+         <TableColumn fx:id="nationalityCol" prefWidth="101.0" text="Nationality" />
+         <TableColumn fx:id="photoCol" prefWidth="116.0" text="Photo" />
+         <TableColumn fx:id="tricksCol" prefWidth="110.0" text="Trick" />
+         <TableColumn fx:id="skateParksCol" prefWidth="132.0" text="Skate Parks" />
+         <TableColumn fx:id="brandsCol" prefWidth="156.0" text="Brands" />
+         <TableColumn fx:id="competitionsCol" prefWidth="227.0" text="Competitions" />
+     </columns>
+   </TableView>
+</VBox>

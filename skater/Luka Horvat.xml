@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<skater>
+    <birthDate>2003-05-12T00:00:00+02:00</birthDate>
+    <competitions>
+        <date>2025-06-14T00:00:00+02:00</date>
+        <id>1</id>
+        <location>Zagreb, Hrvatska</location>
+        <name>Zagreb Open 2025</name>
+    </competitions>
+    <competitions>
+        <date>2026-04-20T00:00:00+02:00</date>
+        <id>3</id>
+        <location>Barcelona, Španjolska</location>
+        <name>European Skate Championship</name>
+    </competitions>
+    <id>1</id>
+    <name>Luka Horvat</name>
+    <nationality>Hrvatska</nationality>
+    <nickname>Hori</nickname>
+    <stance>regular</stance>
+    <tricks>
+        <id>1</id>
+        <name>Ollie</name>
+    </tricks>
+    <tricks>
+        <id>2</id>
+        <name>Kickflip</name>
+    </tricks>
+    <tricks>
+        <id>4</id>
+        <name>50-50 Grind</name>
+    </tricks>
+</skater>
