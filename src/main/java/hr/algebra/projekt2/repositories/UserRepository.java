@@ -7,10 +7,13 @@ import hr.algebra.projekt2.utils.DatabaseUtil;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
 
 public class UserRepository {
     private String get_user_by_name = "select * from korisnik where korisnickoIme = ?";
     private String add_user = "insert into korisnik (korisnickoIme, lozinka, administrator) values(?, ?, ?)";
+    private String getAll = "select * from korisnik";
 
     public User getUserByName(String name) throws UserNotFoundException {
         try(PreparedStatement ps = DatabaseUtil.getConnection().prepareStatement(get_user_by_name)) {
@@ -40,5 +43,28 @@ public class UserRepository {
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
+    }
+
+    public List<User> getAll(){
+        try(PreparedStatement ps = DatabaseUtil.getConnection().prepareStatement(getAll)) {
+            ResultSet rs = ps.executeQuery();
+            List<User> users = new ArrayList<>();
+            while(rs.next()){
+                User user = setUser(rs);
+                users.add(user);
+            }
+            return users;
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    private User setUser(ResultSet rs) throws SQLException {
+        User user = new User();
+        user.setId(rs.getInt("id"));
+        user.setName(rs.getString("korisnickoIme"));
+        user.setPassword(rs.getString("lozinka"));
+        user.setAdmin(rs.getBoolean("administrator"));
+        return user;
     }
 }

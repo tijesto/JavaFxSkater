@@ -88,7 +88,7 @@ public class Skater {
         return skateParks;
     }
 
-    @XmlTransient
+
     public void setSkateParks(List<SkatePark> skateParks) {
         this.skateParks = skateParks;
     }
@@ -97,7 +97,6 @@ public class Skater {
         return brands;
     }
 
-    @XmlTransient
     public void setBrands(List<Brand> brands) {
         this.brands = brands;
     }

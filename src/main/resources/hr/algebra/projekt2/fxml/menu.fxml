@@ -39,5 +39,10 @@
           <MenuItem mnemonicParsing="false" onAction="#handleExtractSkater" text="Skater" />
         </items>
       </Menu>
+      <Menu mnemonicParsing="false" text="Backup">
+        <items>
+          <MenuItem mnemonicParsing="false" onAction="#handleBackup" text="Backup" />
+        </items>
+      </Menu>
   </menus>
 </MenuBar>

@@ -82,6 +82,10 @@ public class MenuController implements Initializable {
         loadNewStage("fxml/skater/extract.fxml", "Extract skater");
     }
 
+    public void handleBackup() {
+        loadNewStage("fxml/backUp.fxml", "back Up");
+    }
+
     private void loadNewStage(String path, String title){
         Stage stage = new Stage();
         stage.initModality(Modality.NONE);
