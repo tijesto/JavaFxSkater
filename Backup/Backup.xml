@@ -216,4 +216,104 @@
             <password>admin</password>
         </user>
     </users>
+    <brands>
+        <brand>
+            <id>1</id>
+            <name>Element</name>
+            <type>daska</type>
+        </brand>
+        <brand>
+            <id>2</id>
+            <name>Santa Cruz</name>
+            <type>daska</type>
+        </brand>
+        <brand>
+            <id>3</id>
+            <name>Independent</name>
+            <type>trucks</type>
+        </brand>
+        <brand>
+            <id>4</id>
+            <name>Spitfire</name>
+            <type>kotaci</type>
+        </brand>
+        <brand>
+            <id>5</id>
+            <name>Vans</name>
+            <type>obuca</type>
+        </brand>
+        <brand>
+            <id>6</id>
+            <name>Nike SB</name>
+            <type>obuca</type>
+        </brand>
+    </brands>
+    <competitions>
+        <competition>
+            <date>2025-06-14T00:00:00+02:00</date>
+            <id>1</id>
+            <location>Zagreb, Hrvatska</location>
+            <name>Zagreb Open 2025</name>
+        </competition>
+        <competition>
+            <date>2025-09-02T00:00:00+02:00</date>
+            <id>2</id>
+            <location>Split, Hrvatska</location>
+            <name>Adria Skate Cup</name>
+        </competition>
+        <competition>
+            <date>2026-04-20T00:00:00+02:00</date>
+            <id>3</id>
+            <location>Barcelona, Španjolska</location>
+            <name>European Skate Championship</name>
+        </competition>
+    </competitions>
+    <tricks>
+        <trick>
+            <id>1</id>
+            <name>Ollie</name>
+        </trick>
+        <trick>
+            <id>2</id>
+            <name>Kickflip</name>
+        </trick>
+        <trick>
+            <id>3</id>
+            <name>Heelflip</name>
+        </trick>
+        <trick>
+            <id>4</id>
+            <name>50-50 Grind</name>
+        </trick>
+        <trick>
+            <id>5</id>
+            <name>Boardslide</name>
+        </trick>
+        <trick>
+            <id>6</id>
+            <name>Pop Shuvit</name>
+        </trick>
+    </tricks>
+    <skateParks>
+        <skateParks>
+            <city>Zagreb</city>
+            <id>1</id>
+            <name>SC Bundek</name>
+        </skateParks>
+        <skateParks>
+            <city>Split</city>
+            <id>2</id>
+            <name>Skatepark Bačvice</name>
+        </skateParks>
+        <skateParks>
+            <city>Los Angeles</city>
+            <id>3</id>
+            <name>Venice Beach Skatepark</name>
+        </skateParks>
+        <skateParks>
+            <city>Zagreb</city>
+            <id>4</id>
+            <name>Trg bana Jelačića spot</name>
+        </skateParks>
+    </skateParks>
 </backup>

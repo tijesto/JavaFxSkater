@@ -20,12 +20,32 @@ public class Backup {
     @XmlElement(name = "user")
     private List<User> users;
 
+    @XmlElementWrapper(name = "brands")
+    @XmlElement(name = "brand")
+    private List<Brand> brands;
+
+    @XmlElementWrapper(name = "competitions")
+    @XmlElement(name = "competition")
+    private List<Competition> competitions;
+
+    @XmlElementWrapper(name = "tricks")
+    @XmlElement(name = "trick")
+    private List<Trick> tricks;
+
+    @XmlElementWrapper(name = "skateParks")
+    @XmlElement(name = "skateParks")
+    private List<SkatePark> skateparks;
+
     public Backup() {
     }
 
-    public Backup(List<Skater> skaters, List<Run> runs, List<User> users) {
+    public Backup(List<Skater> skaters, List<Run> runs, List<User> users, List<Brand> brands, List<Competition> competitions, List<Trick> tricks, List<SkatePark> skateparks) {
         this.skaters = skaters;
         this.runs = runs;
         this.users = users;
+        this.brands = brands;
+        this.competitions = competitions;
+        this.tricks = tricks;
+        this.skateparks = skateparks;
     }
 }
