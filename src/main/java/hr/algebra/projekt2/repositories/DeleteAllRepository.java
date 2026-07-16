@@ -19,7 +19,15 @@ public class DeleteAllRepository {
             "delete skate_park;" +
             "delete trik;" +
             "delete skejter;" +
-            "delete korisnik;";
+            "delete korisnik;" +
+            "ALTER TABLE run ALTER COLUMN id RESTART WITH 1;" +
+            "ALTER TABLE natjecanje ALTER COLUMN id RESTART WITH 1;" +
+            "ALTER TABLE brand_opreme ALTER COLUMN id RESTART WITH 1;" +
+            "ALTER TABLE skate_park ALTER COLUMN id RESTART WITH 1;" +
+            "ALTER TABLE trik ALTER COLUMN id RESTART WITH 1;" +
+            "ALTER TABLE skejter ALTER COLUMN id RESTART WITH 1;" +
+            "ALTER TABLE korisnik ALTER COLUMN id RESTART WITH 1;";
+
 
     public void delete(){
         try(PreparedStatement ps = DatabaseUtil.getConnection().prepareStatement(delete)){

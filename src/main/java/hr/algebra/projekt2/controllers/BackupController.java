@@ -26,7 +26,7 @@ public class BackupController {
     public void handleBackup() {
         try{
 
-            JAXBContext context = JAXBContext.newInstance(Backup.class, Skater.class, Trick.class);
+            JAXBContext context = JAXBContext.newInstance(Backup.class);
 
             Marshaller marshaller = context.createMarshaller();
 

@@ -83,7 +83,11 @@ public class MenuController implements Initializable {
     }
 
     public void handleBackup() {
-        loadNewStage("fxml/backUp.fxml", "back Up");
+        loadNewStage("fxml/backUp.fxml", "Backup");
+    }
+
+    public void handleRestore() {
+        loadNewStage("fxml/restore.fxml", "Restore data");
     }
 
     private void loadNewStage(String path, String title){

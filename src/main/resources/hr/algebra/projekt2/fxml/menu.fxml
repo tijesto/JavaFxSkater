@@ -42,6 +42,7 @@
       <Menu mnemonicParsing="false" text="Backup">
         <items>
           <MenuItem mnemonicParsing="false" onAction="#handleBackup" text="Backup" />
+            <MenuItem mnemonicParsing="false" onAction="#handleRestore" text="Restore data" />
         </items>
       </Menu>
   </menus>

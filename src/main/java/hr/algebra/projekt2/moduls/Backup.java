@@ -8,32 +8,19 @@ import java.util.List;
 
 @XmlRootElement(name = "backup")
 public class Backup {
-    @XmlElementWrapper(name = "skaters")
-    @XmlElement(name = "skater")
+
     private List<Skater> skaters;
 
-    @XmlElementWrapper(name = "runs")
-    @XmlElement(name = "run")
     private List<Run> runs;
 
-    @XmlElementWrapper(name = "users")
-    @XmlElement(name = "user")
     private List<User> users;
 
-    @XmlElementWrapper(name = "brands")
-    @XmlElement(name = "brand")
     private List<Brand> brands;
 
-    @XmlElementWrapper(name = "competitions")
-    @XmlElement(name = "competition")
     private List<Competition> competitions;
 
-    @XmlElementWrapper(name = "tricks")
-    @XmlElement(name = "trick")
     private List<Trick> tricks;
 
-    @XmlElementWrapper(name = "skateParks")
-    @XmlElement(name = "skateParks")
     private List<SkatePark> skateparks;
 
     public Backup() {
@@ -47,5 +34,75 @@ public class Backup {
         this.competitions = competitions;
         this.tricks = tricks;
         this.skateparks = skateparks;
+    }
+
+    @XmlElementWrapper(name = "skaters")
+    @XmlElement(name = "skater")
+    public List<Skater> getSkaters() {
+        return skaters;
+    }
+
+    public void setSkaters(List<Skater> skaters) {
+        this.skaters = skaters;
+    }
+
+    @XmlElementWrapper(name = "skateParks")
+    @XmlElement(name = "skateParks")
+    public List<SkatePark> getSkateparks() {
+        return skateparks;
+    }
+
+    public void setSkateparks(List<SkatePark> skateparks) {
+        this.skateparks = skateparks;
+    }
+
+    @XmlElementWrapper(name = "tricks")
+    @XmlElement(name = "trick")
+    public List<Trick> getTricks() {
+        return tricks;
+    }
+
+    public void setTricks(List<Trick> tricks) {
+        this.tricks = tricks;
+    }
+
+    @XmlElementWrapper(name = "competitions")
+    @XmlElement(name = "competition")
+    public List<Competition> getCompetitions() {
+        return competitions;
+    }
+
+    public void setCompetitions(List<Competition> competitions) {
+        this.competitions = competitions;
+    }
+
+    @XmlElementWrapper(name = "brands")
+    @XmlElement(name = "brand")
+    public List<Brand> getBrands() {
+        return brands;
+    }
+
+    public void setBrands(List<Brand> brands) {
+        this.brands = brands;
+    }
+
+    @XmlElementWrapper(name = "users")
+    @XmlElement(name = "user")
+    public List<User> getUsers() {
+        return users;
+    }
+
+    public void setUsers(List<User> users) {
+        this.users = users;
+    }
+
+    @XmlElementWrapper(name = "runs")
+    @XmlElement(name = "run")
+    public List<Run> getRuns() {
+        return runs;
+    }
+
+    public void setRuns(List<Run> runs) {
+        this.runs = runs;
     }
 }

@@ -30,10 +30,10 @@ public class SkaterRepository implements Repository<Skater> {
     private static final String getSkateParksIds = "select park_id id from skejter_park where skejter_id = ?";
     private static final String getTricksIds = "select trik_id id from skejter_trik where skejter_id = ?";
 
-    private static final String addRelationSkaterTrick = "insert into skejter_trik (skejter_id, trik_id) values(?, ?)";
-    private static final String addRelationSkaterPark = "insert into skejter_park (skejter_id, park_id) values(?, ?)";
-    private static final String addRelationSkaterBrand = "insert into skejter_brand (skejter_id, brand_id) values(?, ?)";
-    private static final String addRelationSkaterCompetition = "insert into skejter_natjecanje (skejter_id, natjecanje_id) values(?, ?)";
+    private static final String addRelationSkaterTrick = "merge into skejter_trik (skejter_id, trik_id) values(?, ?)";
+    private static final String addRelationSkaterPark = "merge into skejter_park (skejter_id, park_id) values(?, ?)";
+    private static final String addRelationSkaterBrand = "merge into skejter_brand (skejter_id, brand_id) values(?, ?)";
+    private static final String addRelationSkaterCompetition = "merge into skejter_natjecanje (skejter_id, natjecanje_id) values(?, ?)";
 
     @Override
     public List<Skater> getAll() {
