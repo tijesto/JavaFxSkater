@@ -1,5 +1,7 @@
 package hr.algebra.projekt2.moduls;
 
+import jakarta.xml.bind.annotation.XmlElement;
+import jakarta.xml.bind.annotation.XmlElementWrapper;
 import jakarta.xml.bind.annotation.XmlRootElement;
 import jakarta.xml.bind.annotation.XmlTransient;
 
@@ -76,6 +78,8 @@ public class Skater {
         this.photo = photo;
     }
 
+    @XmlElementWrapper(name = "tricks")
+    @XmlElement(name = "trick")
     public List<Trick> getTricks() {
         return tricks;
     }
@@ -84,15 +88,18 @@ public class Skater {
         this.tricks = tricks;
     }
 
+    @XmlElementWrapper(name = "skateParks")
+    @XmlElement(name = "skatePark")
     public List<SkatePark> getSkateParks() {
         return skateParks;
     }
-
 
     public void setSkateParks(List<SkatePark> skateParks) {
         this.skateParks = skateParks;
     }
 
+    @XmlElementWrapper(name = "brands")
+    @XmlElement(name = "brand")
     public List<Brand> getBrands() {
         return brands;
     }
@@ -101,6 +108,8 @@ public class Skater {
         this.brands = brands;
     }
 
+    @XmlElementWrapper(name = "competitions")
+    @XmlElement(name = "competitions")
     public List<Competition> getCompetitions() {
         return competitions;
     }

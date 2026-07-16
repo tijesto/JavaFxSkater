@@ -3,6 +3,7 @@ package hr.algebra.projekt2.controllers;
 import hr.algebra.projekt2.exceptions.NotFound;
 import hr.algebra.projekt2.moduls.Backup;
 import hr.algebra.projekt2.moduls.Skater;
+import hr.algebra.projekt2.moduls.Trick;
 import hr.algebra.projekt2.repositories.RunRepository;
 import hr.algebra.projekt2.repositories.SkaterRepository;
 import hr.algebra.projekt2.repositories.UserRepository;
@@ -22,7 +23,7 @@ public class BackupController {
     public void handleBackup() {
         try{
 
-            JAXBContext context = JAXBContext.newInstance(Backup.class);
+            JAXBContext context = JAXBContext.newInstance(Backup.class, Skater.class, Trick.class);
 
             Marshaller marshaller = context.createMarshaller();
 
