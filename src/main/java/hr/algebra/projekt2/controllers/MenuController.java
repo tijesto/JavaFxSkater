@@ -90,6 +90,10 @@ public class MenuController implements Initializable {
         loadNewStage("fxml/restore.fxml", "Restore data");
     }
 
+    public void handleSearchSkater() {
+        loadNewStage("fxml/skater/search.fxml", "Search");
+    }
+
     private void loadNewStage(String path, String title){
         Stage stage = new Stage();
         stage.initModality(Modality.NONE);

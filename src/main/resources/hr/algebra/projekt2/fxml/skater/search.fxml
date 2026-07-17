@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="209.0" prefWidth="487.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.algebra.projekt2.controllers.skater.SkaterSearchController">
+   <children>
+      <Label layoutX="123.0" layoutY="52.0" text="Skater Id: " />
+      <Label layoutX="123.0" layoutY="109.0" text="Skater Name: " />
+      <TextField fx:id="idField" layoutX="223.0" layoutY="48.0" />
+      <TextField fx:id="nameField" layoutX="223.0" layoutY="105.0" />
+      <Button layoutX="223.0" layoutY="156.0" mnemonicParsing="false" onAction="#handleSearch" text="Search" />
+   </children>
+</AnchorPane>

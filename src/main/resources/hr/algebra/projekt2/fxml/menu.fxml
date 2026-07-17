@@ -45,5 +45,10 @@
             <MenuItem mnemonicParsing="false" onAction="#handleRestore" text="Restore data" />
         </items>
       </Menu>
+      <Menu mnemonicParsing="false" text="Search">
+        <items>
+          <MenuItem mnemonicParsing="false" onAction="#handleSearchSkater" text="Skater" />
+        </items>
+      </Menu>
   </menus>
 </MenuBar>

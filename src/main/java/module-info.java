@@ -11,6 +11,7 @@ module hr.algebra.projekt2 {
     opens hr.algebra.projekt2 to javafx.fxml;
     exports hr.algebra.projekt2;
     exports hr.algebra.projekt2.controllers;
+    exports hr.algebra.projekt2.procedures;
 
     opens hr.algebra.projekt2.controllers to javafx.fxml;
     opens hr.algebra.projekt2.controllers.skater to javafx.fxml;
@@ -19,6 +20,7 @@ module hr.algebra.projekt2 {
     opens hr.algebra.projekt2.controllers.trick to javafx.fxml;
     opens hr.algebra.projekt2.controllers.competition to javafx.fxml;
     opens hr.algebra.projekt2.controllers.run to javafx.fxml;
+
 
 
     opens hr.algebra.projekt2.moduls to javafx.base, jakarta.xml.bind, org.glassfish.jaxb.runtime;

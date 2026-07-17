@@ -5,6 +5,7 @@ import hr.algebra.projekt2.interfaces.Repository;
 import hr.algebra.projekt2.moduls.*;
 import hr.algebra.projekt2.utils.DatabaseUtil;
 
+import java.sql.CallableStatement;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
@@ -65,6 +66,24 @@ public class SkaterRepository implements Repository<Skater> {
             } else {
                 throw new NotFound();
             }
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    public String getNameById(int id) throws NotFound{
+        try(CallableStatement cs = DatabaseUtil.getConnection().prepareCall("call GET_SKATER(?)")){
+            cs.setInt(1, id);
+            ResultSet rs = cs.executeQuery();
+            String name = null;
+            if(rs.next()){
+                name = rs.getString(1);
+                if(name == null){
+                    throw new NotFound();
+                }
+
+            }
+            return name;
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
