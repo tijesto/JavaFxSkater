@@ -3,6 +3,7 @@ package hr.algebra.projekt2.repositories;
 import hr.algebra.projekt2.utils.AlertUtil;
 import hr.algebra.projekt2.utils.DatabaseUtil;
 
+import java.io.IOException;
 import java.sql.Date;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
@@ -35,5 +36,9 @@ public class DeleteAllRepository {
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
+    }
+
+    public void deleteWithScript() throws IOException {
+        DatabaseUtil.deleteData();
     }
 }
