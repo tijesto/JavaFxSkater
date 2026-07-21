@@ -1,20 +1,28 @@
 package hr.algebra.projekt2;
 
 import hr.algebra.projekt2.exceptions.UserNotFoundException;
+import hr.algebra.projekt2.moduls.Backup;
 import hr.algebra.projekt2.moduls.User;
+import hr.algebra.projekt2.repositories.RestoreRepository;
 import hr.algebra.projekt2.repositories.UserRepository;
 import hr.algebra.projekt2.utils.DatabaseUtil;
+import jakarta.xml.bind.JAXBContext;
+import jakarta.xml.bind.JAXBException;
+import jakarta.xml.bind.Unmarshaller;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+import java.io.File;
 import java.io.IOException;
 import java.sql.SQLException;
 import java.sql.Statement;
 
 public class App extends Application {
     UserRepository repo = new UserRepository();
+    RestoreRepository restoreRepository = new RestoreRepository();
+
     @Override
     public void start(Stage stage) throws IOException {
         try{
@@ -27,21 +35,16 @@ public class App extends Application {
         stage.setTitle("Login");
         stage.setScene(scene);
         stage.show();
-        /*
-        Statement stmt = null;
 
         try {
-            stmt = DatabaseUtil.getConnection().createStatement();
-        } catch (SQLException e) {
+            JAXBContext context = JAXBContext.newInstance(Backup.class);
+            Unmarshaller unmarshaller = context.createUnmarshaller();
+            Backup seeder = (Backup) unmarshaller.unmarshal(new File("Seeder/Seeder.xml"));
+
+            restoreRepository.restoreAllData(seeder);
+
+        } catch (JAXBException e) {
             throw new RuntimeException(e);
         }
-        try {
-            stmt.execute("""
-                CREATE ALIAS GET_SKATER
-                FOR "hr.algebra.projekt2.Procedures.getSkater"
-            """);
-        } catch (SQLException e) {
-            throw new RuntimeException(e);
-        }*/
     }
 }

@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<backup>
+    <skaters>
+        <skater>
+            <birthDate>2003-05-12T00:00:00+02:00</birthDate>
+            <brands>
+                <brand>
+                    <id>1</id>
+                    <name>Element</name>
+                    <type>daska</type>
+                </brand>
+                <brand>
+                    <id>3</id>
+                    <name>Independent</name>
+                    <type>trucks</type>
+                </brand>
+                <brand>
+                    <id>5</id>
+                    <name>Vans</name>
+                    <type>obuca</type>
+                </brand>
+            </brands>
+            <competitions>
+                <competitions>
+                    <date>2025-06-14T00:00:00+02:00</date>
+                    <id>1</id>
+                    <location>Zagreb, Hrvatska</location>
+                    <name>Zagreb Open 2025</name>
+                </competitions>
+                <competitions>
+                    <date>2026-04-20T00:00:00+02:00</date>
+                    <id>3</id>
+                    <location>Barcelona, Španjolska</location>
+                    <name>European Skate Championship</name>
+                </competitions>
+            </competitions>
+            <id>1</id>
+            <name>Luka Horvat</name>
+            <nationality>Hrvatska</nationality>
+            <nickname>Hori</nickname>
+            <skateParks>
+                <skatePark>
+                    <city>Zagreb</city>
+                    <id>1</id>
+                    <name>SC Bundek</name>
+                </skatePark>
+                <skatePark>
+                    <city>Zagreb</city>
+                    <id>4</id>
+                    <name>Trg bana Jelačića spot</name>
+                </skatePark>
+            </skateParks>
+            <stance>regular</stance>
+            <tricks>
+                <trick>
+                    <id>1</id>
+                    <name>Ollie</name>
+                </trick>
+                <trick>
+                    <id>2</id>
+                    <name>Kickflip</name>
+                </trick>
+                <trick>
+                    <id>4</id>
+                    <name>50-50 Grind</name>
+                </trick>
+            </tricks>
+        </skater>
+        <skater>
+            <birthDate>2001-11-03T00:00:00+01:00</birthDate>
+            <brands>
+                <brand>
+                    <id>2</id>
+                    <name>Santa Cruz</name>
+                    <type>daska</type>
+                </brand>
+                <brand>
+                    <id>4</id>
+                    <name>Spitfire</name>
+                    <type>kotaci</type>
+                </brand>
+                <brand>
+                    <id>6</id>
+                    <name>Nike SB</name>
+                    <type>obuca</type>
+                </brand>
+            </brands>
+            <competitions>
+                <competitions>
+                    <date>2025-06-14T00:00:00+02:00</date>
+                    <id>1</id>
+                    <location>Zagreb, Hrvatska</location>
+                    <name>Zagreb Open 2025</name>
+                </competitions>
+            </competitions>
+            <id>2</id>
+            <name>Petra Kovačević</name>
+            <nationality>Hrvatska</nationality>
+            <nickname>Pek</nickname>
+            <skateParks>
+                <skatePark>
+                    <city>Split</city>
+                    <id>2</id>
+                    <name>Skatepark Bačvice</name>
+                </skatePark>
+            </skateParks>
+            <stance>goofy</stance>
+            <tricks>
+                <trick>
+                    <id>1</id>
+                    <name>Ollie</name>
+                </trick>
+                <trick>
+                    <id>3</id>
+                    <name>Heelflip</name>
+                </trick>
+                <trick>
+                    <id>5</id>
+                    <name>Boardslide</name>
+                </trick>
+            </tricks>
+        </skater>
+        <skater>
+            <birthDate>1999-02-27T00:00:00+01:00</birthDate>
+            <brands>
+                <brand>
+                    <id>1</id>
+                    <name>Element</name>
+                    <type>daska</type>
+                </brand>
+                <brand>
+                    <id>4</id>
+                    <name>Spitfire</name>
+                    <type>kotaci</type>
+                </brand>
+                <brand>
+                    <id>5</id>
+                    <name>Vans</name>
+                    <type>obuca</type>
+                </brand>
+            </brands>
+            <competitions>
+                <competitions>
+                    <date>2025-09-02T00:00:00+02:00</date>
+                    <id>2</id>
+                    <location>Split, Hrvatska</location>
+                    <name>Adria Skate Cup</name>
+                </competitions>
+            </competitions>
+            <id>3</id>
+            <name>Marko Babić</name>
+            <nationality>Hrvatska</nationality>
+            <nickname>Baka</nickname>
+            <skateParks>
+                <skatePark>
+                    <city>Zagreb</city>
+                    <id>1</id>
+                    <name>SC Bundek</name>
+                </skatePark>
+                <skatePark>
+                    <city>Los Angeles</city>
+                    <id>3</id>
+                    <name>Venice Beach Skatepark</name>
+                </skatePark>
+            </skateParks>
+            <stance>regular</stance>
+            <tricks>
+                <trick>
+                    <id>1</id>
+                    <name>Ollie</name>
+                </trick>
+                <trick>
+                    <id>2</id>
+                    <name>Kickflip</name>
+                </trick>
+                <trick>
+                    <id>6</id>
+                    <name>Pop Shuvit</name>
+                </trick>
+            </tricks>
+        </skater>
+    </skaters>
+    <runs>
+        <run>
+            <id>1</id>
+            <name>Najbolji run - Zagreb Open</name>
+            <skater>
+                <birthDate>2003-05-12T00:00:00+02:00</birthDate>
+                <id>1</id>
+                <name>Luka Horvat</name>
+                <nationality>Hrvatska</nationality>
+                <nickname>Hori</nickname>
+                <stance>regular</stance>
+            </skater>
+            <tricks>bla bla</tricks>
+        </run>
+        <run>
+            <id>2</id>
+            <name>Trening run #1</name>
+            <skater>
+                <birthDate>2001-11-03T00:00:00+01:00</birthDate>
+                <id>2</id>
+                <name>Petra Kovačević</name>
+                <nationality>Hrvatska</nationality>
+                <nickname>Pek</nickname>
+                <stance>goofy</stance>
+            </skater>
+            <tricks>Ollie</tricks>
+        </run>
+    </runs>
+    <users>
+    </users>
+    <brands>
+        <brand>
+            <id>1</id>
+            <name>Element</name>
+            <type>daska</type>
+        </brand>
+        <brand>
+            <id>2</id>
+            <name>Santa Cruz</name>
+            <type>daska</type>
+        </brand>
+        <brand>
+            <id>3</id>
+            <name>Independent</name>
+            <type>trucks</type>
+        </brand>
+        <brand>
+            <id>4</id>
+            <name>Spitfire</name>
+            <type>kotaci</type>
+        </brand>
+        <brand>
+            <id>5</id>
+            <name>Vans</name>
+            <type>obuca</type>
+        </brand>
+        <brand>
+            <id>6</id>
+            <name>Nike SB</name>
+            <type>obuca</type>
+        </brand>
+    </brands>
+    <competitions>
+        <competition>
+            <date>2025-06-14T00:00:00+02:00</date>
+            <id>1</id>
+            <location>Zagreb, Hrvatska</location>
+            <name>Zagreb Open 2025</name>
+        </competition>
+        <competition>
+            <date>2025-09-02T00:00:00+02:00</date>
+            <id>2</id>
+            <location>Split, Hrvatska</location>
+            <name>Adria Skate Cup</name>
+        </competition>
+        <competition>
+            <date>2026-04-20T00:00:00+02:00</date>
+            <id>3</id>
+            <location>Barcelona, Španjolska</location>
+            <name>European Skate Championship</name>
+        </competition>
+    </competitions>
+    <tricks>
+        <trick>
+            <id>1</id>
+            <name>Ollie</name>
+        </trick>
+        <trick>
+            <id>2</id>
+            <name>Kickflip</name>
+        </trick>
+        <trick>
+            <id>3</id>
+            <name>Heelflip</name>
+        </trick>
+        <trick>
+            <id>4</id>
+            <name>50-50 Grind</name>
+        </trick>
+        <trick>
+            <id>5</id>
+            <name>Boardslide</name>
+        </trick>
+        <trick>
+            <id>6</id>
+            <name>Pop Shuvit</name>
+        </trick>
+    </tricks>
+    <skateParks>
+        <skateParks>
+            <city>Zagreb</city>
+            <id>1</id>
+            <name>SC Bundek</name>
+        </skateParks>
+        <skateParks>
+            <city>Split</city>
+            <id>2</id>
+            <name>Skatepark Bačvice</name>
+        </skateParks>
+        <skateParks>
+            <city>Los Angeles</city>
+            <id>3</id>
+            <name>Venice Beach Skatepark</name>
+        </skateParks>
+        <skateParks>
+            <city>Zagreb</city>
+            <id>4</id>
+            <name>Trg bana Jelačića spot</name>
+        </skateParks>
+    </skateParks>
+</backup>
