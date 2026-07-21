@@ -6,5 +6,7 @@
     </screen>
     <database>
         <connectionString>jdbc:h2:./database</connectionString>
+        <user>sa</user>
+        <password></password>
     </database>
 </configuration>

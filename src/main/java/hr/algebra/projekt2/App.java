@@ -23,7 +23,7 @@ import java.sql.Statement;
 public class App extends Application {
     UserRepository repo = new UserRepository();
     RestoreRepository restoreRepository = new RestoreRepository();
-    Config config = new Config();
+    Config config = Config.getConfig();
 
     @Override
     public void start(Stage stage) throws IOException {

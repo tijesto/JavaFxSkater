@@ -9,7 +9,7 @@ import java.sql.SQLException;
 import java.sql.Statement;
 
 public class DatabaseUtil {
-    private static final Config config = new Config();
+    private static final Config config = Config.getConfig();
 
     private static final Connection INSTANCE;
     private static final String URL = config.getConnString();
@@ -20,7 +20,7 @@ public class DatabaseUtil {
     static{
         try{
 
-            INSTANCE = DriverManager.getConnection(URL, "sa", "");
+            INSTANCE = DriverManager.getConnection(URL, config.getUserName(), config.getPassword());
             initSchema(INSTANCE);
         }catch (Exception e){
             throw new RuntimeException(e);
