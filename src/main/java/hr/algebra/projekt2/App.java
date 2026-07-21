@@ -2,6 +2,7 @@ package hr.algebra.projekt2;
 
 import hr.algebra.projekt2.exceptions.UserNotFoundException;
 import hr.algebra.projekt2.moduls.Backup;
+import hr.algebra.projekt2.moduls.Config;
 import hr.algebra.projekt2.moduls.User;
 import hr.algebra.projekt2.repositories.RestoreRepository;
 import hr.algebra.projekt2.repositories.UserRepository;
@@ -22,6 +23,7 @@ import java.sql.Statement;
 public class App extends Application {
     UserRepository repo = new UserRepository();
     RestoreRepository restoreRepository = new RestoreRepository();
+    Config config = new Config();
 
     @Override
     public void start(Stage stage) throws IOException {
@@ -34,6 +36,8 @@ public class App extends Application {
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("Login");
         stage.setScene(scene);
+        stage.setWidth(config.getWidth());
+        stage.setHeight(config.getHight());
         stage.show();
 
         try {

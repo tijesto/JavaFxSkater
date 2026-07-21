@@ -1,5 +1,7 @@
 package hr.algebra.projekt2.utils;
 
+import hr.algebra.projekt2.moduls.Config;
+
 import java.io.IOException;
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -7,15 +9,17 @@ import java.sql.SQLException;
 import java.sql.Statement;
 
 public class DatabaseUtil {
+    private static final Config config = new Config();
 
     private static final Connection INSTANCE;
-    private static final String URL = "jdbc:h2:./database";
+    private static final String URL = config.getConnString();
 
     private DatabaseUtil(){}
     public static Connection getConnection(){return INSTANCE;}
 
     static{
         try{
+
             INSTANCE = DriverManager.getConnection(URL, "sa", "");
             initSchema(INSTANCE);
         }catch (Exception e){

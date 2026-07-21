@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<configuration>
+    <screen>
+        <width>500</width>
+        <hight>250</hight>
+    </screen>
+    <database>
+        <connectionString>jdbc:h2:./database</connectionString>
+    </database>
+</configuration>
