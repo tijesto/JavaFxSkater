@@ -1,6 +1,7 @@
 package hr.algebra.projekt2.controllers;
 
 import hr.algebra.projekt2.App;
+import hr.algebra.projekt2.enums.Screens;
 import hr.algebra.projekt2.utils.PrimaryStageUtil;
 import hr.algebra.projekt2.utils.SceneUtil;
 import javafx.event.ActionEvent;
@@ -31,7 +32,7 @@ public class MenuController implements Initializable {
     }
 
     public void handleViewSkater() {
-        SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(), "Skaters");
+        SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.SkaterView), "Skaters");
     }
 
     public void handelSkaterAdd() {
@@ -59,7 +60,7 @@ public class MenuController implements Initializable {
     }
 
     public void handleViewRun() {
-        SceneUtil.loadScene(App.class.getResource("fxml/run/view.fxml"), PrimaryStageUtil.getPrimaryStage(), "Runs");
+        SceneUtil.loadScene(App.class.getResource("fxml/run/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.RunView), "Runs");
     }
 
     public void handleAddRun() {

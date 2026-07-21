@@ -1,12 +1,12 @@
 package hr.algebra.projekt2;
 
+import hr.algebra.projekt2.enums.Screens;
 import hr.algebra.projekt2.exceptions.UserNotFoundException;
 import hr.algebra.projekt2.moduls.Backup;
 import hr.algebra.projekt2.moduls.Config;
 import hr.algebra.projekt2.moduls.User;
 import hr.algebra.projekt2.repositories.RestoreRepository;
 import hr.algebra.projekt2.repositories.UserRepository;
-import hr.algebra.projekt2.utils.DatabaseUtil;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
 import jakarta.xml.bind.Unmarshaller;
@@ -17,8 +17,6 @@ import javafx.stage.Stage;
 
 import java.io.File;
 import java.io.IOException;
-import java.sql.SQLException;
-import java.sql.Statement;
 
 public class App extends Application {
     UserRepository repo = new UserRepository();
@@ -36,8 +34,8 @@ public class App extends Application {
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("Login");
         stage.setScene(scene);
-        stage.setWidth(config.getWidth());
-        stage.setHeight(config.getHight());
+        stage.setWidth(config.getWidth(Screens.Login));
+        stage.setHeight(config.getHeight(Screens.Login));
         stage.show();
 
         try {

@@ -1,6 +1,7 @@
 package hr.algebra.projekt2.controllers;
 
 import hr.algebra.projekt2.App;
+import hr.algebra.projekt2.enums.Screens;
 import hr.algebra.projekt2.exceptions.UserNotFoundException;
 import hr.algebra.projekt2.moduls.User;
 import hr.algebra.projekt2.repositories.UserRepository;
@@ -40,7 +41,7 @@ public class LoginController {
             user = userRepository.getUserByName(usernameField.getText());
             if(Objects.equals(user.getPassword(), passwordField.getText())){
                 PrimaryStageUtil.setPrimaryStage((Stage)usernameField.getScene().getWindow());
-                SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(), "Skaters");
+                SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.SkaterView), "Skaters");
 
             }else{
                 AlertUtil.showError("Error", "Wrong user name or password");

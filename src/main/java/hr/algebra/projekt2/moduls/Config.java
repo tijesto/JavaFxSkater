@@ -1,10 +1,7 @@
 package hr.algebra.projekt2.moduls;
 
-import jakarta.xml.bind.JAXBContext;
-import jakarta.xml.bind.JAXBException;
-import jakarta.xml.bind.Unmarshaller;
+import hr.algebra.projekt2.enums.Screens;
 import org.w3c.dom.Document;
-import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 import org.xml.sax.SAXException;
 
@@ -19,7 +16,7 @@ public class Config {
     private static Config config;
 
     private int width;
-    private int hight;
+    private int height;
     private String connString;
     private String userName;
     private String password;
@@ -42,27 +39,60 @@ public class Config {
             Document doc = builder.parse(new File("Config/config.xml"));
             doc.getDocumentElement().normalize();
 
-            NodeList screen = doc.getElementsByTagName("screen").item(0).getChildNodes();
+            NodeList screen = doc.getElementsByTagName("screens").item(0).getChildNodes();
             NodeList database = doc.getElementsByTagName("database").item(0).getChildNodes();
 
            connString = database.item(1).getTextContent();
            userName= database.item(3).getTextContent();
            password = database.item(5).getTextContent();
 
-            width = Integer.parseInt(screen.item(1).getTextContent());
-            hight = Integer.parseInt(screen.item(3).getTextContent());
+           width = Integer.parseInt(screen.item(1).getChildNodes().item(1).getTextContent());
+           height = Integer.parseInt(screen.item(1).getChildNodes().item(3).getTextContent());
+
 
         } catch (ParserConfigurationException | IOException | SAXException e) {
             throw new RuntimeException(e);
         }
     }
 
-    public int getWidth() {
+    private void loadScreen(Screens screen) {
+        DocumentBuilder builder = null;
+        try {
+            builder = DocumentBuilderFactory.newInstance().newDocumentBuilder();
+            Document doc = builder.parse(new File("Config/config.xml"));
+            doc.getDocumentElement().normalize();
+
+            NodeList configScreen = doc.getElementsByTagName("screens").item(0).getChildNodes();
+
+
+
+            switch(screen){
+                case Login:
+                    width = Integer.parseInt(configScreen.item(1).getChildNodes().item(1).getTextContent());
+                    height = Integer.parseInt(configScreen.item(1).getChildNodes().item(3).getTextContent());
+                    break;
+                case SkaterView:
+                    width = Integer.parseInt(configScreen.item(3).getChildNodes().item(1).getTextContent());
+                    height = Integer.parseInt(configScreen.item(3).getChildNodes().item(3).getTextContent());
+                    break;
+                case RunView:
+                    width = Integer.parseInt(configScreen.item(5).getChildNodes().item(1).getTextContent());
+                    height = Integer.parseInt(configScreen.item(5).getChildNodes().item(3).getTextContent());
+                    break;
+            }
+        } catch (ParserConfigurationException | IOException | SAXException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    public int getWidth(Screens screen) {
+        loadScreen(screen);
         return width;
     }
 
-    public int getHight() {
-        return hight;
+    public int getHeight(Screens screen) {
+        loadScreen(screen);
+        return height;
     }
 
     public String getConnString() {

@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <configuration>
-    <screen>
-        <width>500</width>
-        <hight>250</hight>
-    </screen>
+    <screens>
+        <screen>
+            <width>500</width>
+            <hight>250</hight>
+        </screen>
+        <screen>
+            <width>1200</width>
+            <hight>500</hight>
+        </screen>
+        <screen>
+            <width>600</width>
+            <hight>400</hight>
+        </screen>
+    </screens>
     <database>
         <connectionString>jdbc:h2:./database</connectionString>
         <user>sa</user>
