@@ -16,10 +16,12 @@ import java.net.URL;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 
 public class SkaterExtractController implements Initializable {
     public ComboBox<String> skatersComboBox;
     SkaterRepository skaterRepository = new SkaterRepository();
+    Logger logger = Logger.getLogger(SkaterExtractController.class.getName());
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
@@ -48,6 +50,7 @@ public class SkaterExtractController implements Initializable {
             marshaller.marshal(
                     skaterRepository.getByName(skatersComboBox.getValue()), skater);
             AlertUtil.showMassage("Massage", "Skater extracted");
+            logger.info("Skater extracted: " + skatersComboBox.getValue());
 
         } catch (JAXBException e) {
             AlertUtil.showError("Error", e.getMessage());

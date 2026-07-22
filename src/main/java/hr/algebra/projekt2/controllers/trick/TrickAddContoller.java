@@ -6,8 +6,11 @@ import hr.algebra.projekt2.utils.AlertUtil;
 import javafx.event.ActionEvent;
 import javafx.scene.control.TextField;
 
+import java.util.logging.Logger;
+
 public class TrickAddContoller {
     TrickRepository trickRepository = new TrickRepository();
+    Logger logger = Logger.getLogger(TrickAddContoller.class.getName());
 
     public TextField nameField;
 
@@ -16,6 +19,9 @@ public class TrickAddContoller {
             Trick trick = new Trick();
             trick.setName(nameField.getText());
             trickRepository.add(trick);
+
+            logger.info("Trick added: " + nameField.getText());
+
             nameField.clear();
             AlertUtil.showMassage("Massage", "Trick added");
         }catch (RuntimeException e){

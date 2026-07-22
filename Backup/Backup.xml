@@ -1,5 +1,113 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <backup>
+    <brands>
+        <brand>
+            <id>1</id>
+            <name>Element</name>
+            <type>daska</type>
+        </brand>
+        <brand>
+            <id>2</id>
+            <name>Santa Cruz</name>
+            <type>daska</type>
+        </brand>
+        <brand>
+            <id>3</id>
+            <name>Independent</name>
+            <type>trucks</type>
+        </brand>
+        <brand>
+            <id>4</id>
+            <name>Spitfire</name>
+            <type>kotaci</type>
+        </brand>
+        <brand>
+            <id>5</id>
+            <name>Vans</name>
+            <type>obuca</type>
+        </brand>
+        <brand>
+            <id>6</id>
+            <name>Nike SB</name>
+            <type>obuca</type>
+        </brand>
+    </brands>
+    <competitions>
+        <competition>
+            <date>2025-06-14T00:00:00+02:00</date>
+            <id>1</id>
+            <location>Zagreb, Hrvatska</location>
+            <name>Zagreb Open 2025</name>
+        </competition>
+        <competition>
+            <date>2025-09-02T00:00:00+02:00</date>
+            <id>2</id>
+            <location>Split, Hrvatska</location>
+            <name>Adria Skate Cup</name>
+        </competition>
+        <competition>
+            <date>2026-04-20T00:00:00+02:00</date>
+            <id>3</id>
+            <location>Barcelona, Španjolska</location>
+            <name>European Skate Championship</name>
+        </competition>
+        <competition>
+            <date>2026-07-01T00:00:00+02:00</date>
+            <id>4</id>
+            <location>asd</location>
+            <name>sada</name>
+        </competition>
+    </competitions>
+    <runs>
+        <run>
+            <id>1</id>
+            <name>Najbolji run - Zagreb Open</name>
+            <skater>
+                <birthDate>2003-05-12T00:00:00+02:00</birthDate>
+                <id>1</id>
+                <name>Luka Horvat</name>
+                <nationality>Hrvatska</nationality>
+                <nickname>Hori</nickname>
+                <stance>regular</stance>
+            </skater>
+            <tricks>bla bla</tricks>
+        </run>
+        <run>
+            <id>2</id>
+            <name>Trening run #1</name>
+            <skater>
+                <birthDate>2001-11-03T00:00:00+01:00</birthDate>
+                <id>2</id>
+                <name>Petra Kovačević</name>
+                <nationality>Hrvatska</nationality>
+                <nickname>Pek</nickname>
+                <stance>goofy</stance>
+            </skater>
+            <tricks>Ollie</tricks>
+        </run>
+    </runs>
+    <skateParks>
+        <skateParks>
+            <city>Zagreb</city>
+            <id>1</id>
+            <name>SC Bundek</name>
+        </skateParks>
+        <skateParks>
+            <city>Split</city>
+            <id>2</id>
+            <name>Skatepark Bačvice</name>
+        </skateParks>
+        <skateParks>
+            <city>Los Angeles</city>
+            <id>3</id>
+            <name>Venice Beach Skatepark</name>
+        </skateParks>
+        <skateParks>
+            <city>Zagreb</city>
+            <id>4</id>
+            <name>Trg bana Jelačića spot</name>
+        </skateParks>
+    </skateParks>
     <skaters>
         <skater>
             <birthDate>2003-05-12T00:00:00+02:00</birthDate>
@@ -180,94 +288,6 @@
             </tricks>
         </skater>
     </skaters>
-    <runs>
-        <run>
-            <id>1</id>
-            <name>Najbolji run - Zagreb Open</name>
-            <skater>
-                <birthDate>2003-05-12T00:00:00+02:00</birthDate>
-                <id>1</id>
-                <name>Luka Horvat</name>
-                <nationality>Hrvatska</nationality>
-                <nickname>Hori</nickname>
-                <stance>regular</stance>
-            </skater>
-            <tricks>bla bla</tricks>
-        </run>
-        <run>
-            <id>2</id>
-            <name>Trening run #1</name>
-            <skater>
-                <birthDate>2001-11-03T00:00:00+01:00</birthDate>
-                <id>2</id>
-                <name>Petra Kovačević</name>
-                <nationality>Hrvatska</nationality>
-                <nickname>Pek</nickname>
-                <stance>goofy</stance>
-            </skater>
-            <tricks>Ollie</tricks>
-        </run>
-    </runs>
-    <users>
-        <user>
-            <admin>true</admin>
-            <id>1</id>
-            <name>admin</name>
-            <password>admin</password>
-        </user>
-    </users>
-    <brands>
-        <brand>
-            <id>1</id>
-            <name>Element</name>
-            <type>daska</type>
-        </brand>
-        <brand>
-            <id>2</id>
-            <name>Santa Cruz</name>
-            <type>daska</type>
-        </brand>
-        <brand>
-            <id>3</id>
-            <name>Independent</name>
-            <type>trucks</type>
-        </brand>
-        <brand>
-            <id>4</id>
-            <name>Spitfire</name>
-            <type>kotaci</type>
-        </brand>
-        <brand>
-            <id>5</id>
-            <name>Vans</name>
-            <type>obuca</type>
-        </brand>
-        <brand>
-            <id>6</id>
-            <name>Nike SB</name>
-            <type>obuca</type>
-        </brand>
-    </brands>
-    <competitions>
-        <competition>
-            <date>2025-06-14T00:00:00+02:00</date>
-            <id>1</id>
-            <location>Zagreb, Hrvatska</location>
-            <name>Zagreb Open 2025</name>
-        </competition>
-        <competition>
-            <date>2025-09-02T00:00:00+02:00</date>
-            <id>2</id>
-            <location>Split, Hrvatska</location>
-            <name>Adria Skate Cup</name>
-        </competition>
-        <competition>
-            <date>2026-04-20T00:00:00+02:00</date>
-            <id>3</id>
-            <location>Barcelona, Španjolska</location>
-            <name>European Skate Championship</name>
-        </competition>
-    </competitions>
     <tricks>
         <trick>
             <id>1</id>
@@ -294,26 +314,18 @@
             <name>Pop Shuvit</name>
         </trick>
     </tricks>
-    <skateParks>
-        <skateParks>
-            <city>Zagreb</city>
+    <users>
+        <user>
+            <admin>true</admin>
             <id>1</id>
-            <name>SC Bundek</name>
-        </skateParks>
-        <skateParks>
-            <city>Split</city>
+            <name>admin</name>
+            <password>admin</password>
+        </user>
+        <user>
+            <admin>false</admin>
             <id>2</id>
-            <name>Skatepark Bačvice</name>
-        </skateParks>
-        <skateParks>
-            <city>Los Angeles</city>
-            <id>3</id>
-            <name>Venice Beach Skatepark</name>
-        </skateParks>
-        <skateParks>
-            <city>Zagreb</city>
-            <id>4</id>
-            <name>Trg bana Jelačića spot</name>
-        </skateParks>
-    </skateParks>
+            <name>k</name>
+            <password>k</password>
+        </user>
+    </users>
 </backup>

@@ -10,9 +10,11 @@ import javafx.scene.control.ComboBox;
 
 import java.net.URL;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 
 public class SkaterDeleteController implements Initializable {
     SkaterRepository skaterRepository = new SkaterRepository();
+    Logger logger = Logger.getLogger(SkaterDeleteController.class.getName());
 
     public ComboBox<String> namesComboBox;
 
@@ -25,6 +27,8 @@ public class SkaterDeleteController implements Initializable {
     public void handleDelete() {
         try {
             skaterRepository.deleteById(skaterRepository.getByName(namesComboBox.getValue()).getId());
+
+            logger.info("Skater deleted: " + namesComboBox.getValue());
 
             namesComboBox.getItems().clear();
             initializeBox(namesComboBox);

@@ -10,6 +10,7 @@ import java.net.URL;
 import java.time.ZoneId;
 import java.util.Date;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 
 public class SkaterAddController implements Initializable {
 
@@ -18,10 +19,7 @@ public class SkaterAddController implements Initializable {
     SkateParkRepository skateParkRepository = new SkateParkRepository();
     TrickRepository trickRepository = new TrickRepository();
     SkaterRepository skaterRepository = new SkaterRepository();
-
-
-
-
+    Logger logger = Logger.getLogger(SkaterAddController.class.getName());
 
     public ListView<Trick> tricksListView;
     public ListView<SkatePark> skateParksListView;
@@ -78,6 +76,8 @@ public class SkaterAddController implements Initializable {
             skater.setBrands(brandsListView.getItems());
             skater.setCompetitions(competitionsListView.getItems());
             skaterRepository.addSkaterComplete(skater);
+
+            logger.info("Skater added: " + nameField.getText());
 
             resetFields();
 

@@ -14,9 +14,11 @@ import javafx.stage.Stage;
 
 
 import java.util.Objects;
+import java.util.logging.Logger;
 
 public class LoginController {
     UserRepository userRepository = new UserRepository();
+    Logger logger = Logger.getLogger(LoginController.class.getName());
     public static User user = new User();
 
     public TextField usernameField;
@@ -28,6 +30,9 @@ public class LoginController {
             userRepository.getUserByName(usernameField.getText());
         } catch (UserNotFoundException e) {
             userRepository.addUser(new User(usernameField.getText(), passwordField.getText(), false));
+
+            logger.info("New user created: " + usernameField.getText());
+
             usernameField.clear();
             passwordField.clear();
             AlertUtil.showMassage("Massage", "User added");

@@ -7,9 +7,12 @@ import javafx.event.ActionEvent;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TextField;
 
+import java.util.logging.Logger;
+
 public class SkateParkAddController {
 
     SkateParkRepository skateParkRepository = new SkateParkRepository();
+    Logger logger = Logger.getLogger(SkateParkAddController.class.getName());
 
     public TextField nameField;
     public TextField cityField;
@@ -20,6 +23,9 @@ public class SkateParkAddController {
             skatePark.setName(nameField.getText());
             skatePark.setCity(cityField.getText());
             skateParkRepository.add(skatePark);
+
+            logger.info("Skate park added: " + nameField.getText());
+
             nameField.clear();
             cityField.clear();
             AlertUtil.showMassage("Massage", "Skate park added");

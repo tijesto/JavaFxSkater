@@ -63,9 +63,6 @@ public class Config {
             doc.getDocumentElement().normalize();
 
             NodeList configScreen = doc.getElementsByTagName("screens").item(0).getChildNodes();
-
-
-
             switch(screen){
                 case Login:
                     width = Integer.parseInt(configScreen.item(1).getChildNodes().item(1).getTextContent());

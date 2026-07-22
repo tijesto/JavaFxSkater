@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <configuration>
     <screens>
-        <screen>
+        <screen name="login">
             <width>500</width>
             <hight>250</hight>
         </screen>
-        <screen>
+        <screen name="skaterView">
             <width>1200</width>
             <hight>500</hight>
         </screen>
-        <screen>
+        <screen name="runView">
             <width>600</width>
             <hight>400</hight>
         </screen>

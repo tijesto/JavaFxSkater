@@ -9,9 +9,11 @@ import javafx.scene.control.TextField;
 
 import java.time.ZoneId;
 import java.util.Date;
+import java.util.logging.Logger;
 
 public class CompetitionAddController {
     CompetitionRepository competitionRepository = new CompetitionRepository();
+    Logger logger = Logger.getLogger(CompetitionAddController.class.getName());
 
     public TextField nameField;
     public TextField locationField;
@@ -26,11 +28,14 @@ public class CompetitionAddController {
                     dateField.getValue().atStartOfDay(ZoneId.systemDefault()).toInstant()));
             competitionRepository.add(competition);
 
+            logger.info("Added competition: " + nameField.getText());
+
             locationField.clear();
             nameField.clear();
             dateField.setValue(null);
 
             AlertUtil.showMassage("Massage", "Competition added");
+
         }catch (RuntimeException e){
             AlertUtil.showError("Error", "Database error");
         }

@@ -8,11 +8,13 @@ import javafx.scene.control.Button;
 
 import java.net.URL;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 
 public class BrandsAutoAdd implements Initializable {
 
     private final BrandService loaderService = new BrandService();
     public Button loadButton;
+    Logger logger = Logger.getLogger(BrandsAutoAdd.class.getName());
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
@@ -29,6 +31,10 @@ public class BrandsAutoAdd implements Initializable {
     public void handleAutoAdd() {
         loadButton.setDisable(true);
 
+        logger.info("Added brands from outside source");
+
         loaderService.restart();
+
+
     }
 }

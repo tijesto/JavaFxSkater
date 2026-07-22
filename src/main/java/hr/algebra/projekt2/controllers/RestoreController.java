@@ -10,10 +10,12 @@ import jakarta.xml.bind.Unmarshaller;
 import javafx.event.ActionEvent;
 
 import java.io.File;
+import java.util.logging.Logger;
 
 public class RestoreController {
     RestoreRepository restoreRepository = new RestoreRepository();
     DeleteAllRepository deleteAllRepository = new DeleteAllRepository();
+    Logger logger = Logger.getLogger(RestoreController.class.getName());
 
     public void handleRestore() {
         try {
@@ -28,6 +30,7 @@ public class RestoreController {
             restoreRepository.restoreAllData(backup);
 
             AlertUtil.showMassage("Massage", "Data restored");
+            logger.info("Data restored from backup");
         } catch (JAXBException e) {
             AlertUtil.showError("Error", e.getMessage());
             throw new RuntimeException(e);

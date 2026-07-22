@@ -10,9 +10,11 @@ import javafx.scene.control.ComboBox;
 
 import java.net.URL;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 
 public class RunDeleteController implements Initializable {
     RunRepository runRepository = new RunRepository();
+    Logger logger = Logger.getLogger(RunDeleteController.class.getName());
 
     public ComboBox<String> nameComboBox;
 
@@ -25,6 +27,7 @@ public class RunDeleteController implements Initializable {
         try{
             runRepository.deleteById(runRepository.getByName(nameComboBox.getValue()).getId());
             AlertUtil.showMassage("Massage", "Run deleted");
+            logger.info("Deleted run: " + nameComboBox.getValue());
         } catch (RuntimeException e) {
             System.out.println(e.getMessage());
             AlertUtil.showError("Error", "Database error");

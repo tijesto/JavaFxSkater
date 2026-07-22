@@ -18,11 +18,13 @@ import java.net.URL;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 import java.util.stream.Collectors;
 
 public class RunAddController implements Initializable {
     RunRepository runRepository = new RunRepository();
     SkaterRepository skaterRepository = new SkaterRepository();
+    Logger logger = Logger.getLogger(RunAddController.class.getName());
 
     List<String> trickList = new ArrayList<>();
 
@@ -71,6 +73,9 @@ public class RunAddController implements Initializable {
                 .collect(Collectors.joining(", ")));
         try{
             runRepository.add(run);
+
+            logger.info("Added run: " + nameField.getText());
+
             nameField.clear();
             skaterComboBox.setValue(null);
             dragLabel.setText("Drag here");

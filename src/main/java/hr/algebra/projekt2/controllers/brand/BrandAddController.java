@@ -11,9 +11,11 @@ import javafx.scene.control.TextField;
 import java.net.URL;
 import java.sql.SQLException;
 import java.util.ResourceBundle;
+import java.util.logging.Logger;
 
 public class BrandAddController implements Initializable {
     BrandRepository brandRepository = new BrandRepository();
+    Logger logger = Logger.getLogger(BrandAddController.class.getName());
 
     public TextField nameField;
     public ComboBox typeComboBox;
@@ -31,6 +33,9 @@ public class BrandAddController implements Initializable {
             brand.setName(nameField.getText());
             brand.setType(typeComboBox.getValue().toString());
             brandRepository.add(brand);
+
+            logger.info("Added Brand: " + nameField.getText());
+
             nameField.clear();
             typeComboBox.setValue(null);
             AlertUtil.showMassage("Massage", "Brand Added");

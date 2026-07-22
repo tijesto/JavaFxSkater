@@ -13,6 +13,7 @@ import jakarta.xml.bind.Marshaller;
 import javafx.event.ActionEvent;
 
 import java.io.File;
+import java.util.logging.Logger;
 
 public class BackupController {
     SkaterRepository skaterRepository = new SkaterRepository();
@@ -22,6 +23,7 @@ public class BackupController {
     CompetitionRepository competitionRepository = new CompetitionRepository();
     SkateParkRepository skateParkRepository = new SkateParkRepository();
     TrickRepository trickRepository = new TrickRepository();
+    Logger logger = Logger.getLogger(BackupController.class.getName());
 
     public void handleBackup() {
         try{
@@ -47,6 +49,7 @@ public class BackupController {
             marshaller.marshal(backup, backupFile);
 
             AlertUtil.showMassage("Massage", "Skater extracted");
+            logger.info("Backup created");
 
         }catch (JAXBException e) {
             AlertUtil.showError("Error", e.getMessage());

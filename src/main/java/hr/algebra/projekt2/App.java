@@ -7,6 +7,7 @@ import hr.algebra.projekt2.moduls.Config;
 import hr.algebra.projekt2.moduls.User;
 import hr.algebra.projekt2.repositories.RestoreRepository;
 import hr.algebra.projekt2.repositories.UserRepository;
+import hr.algebra.projekt2.utils.LogUtil;
 import jakarta.xml.bind.JAXBContext;
 import jakarta.xml.bind.JAXBException;
 import jakarta.xml.bind.Unmarshaller;
@@ -17,14 +18,19 @@ import javafx.stage.Stage;
 
 import java.io.File;
 import java.io.IOException;
+import java.util.logging.Logger;
 
 public class App extends Application {
     UserRepository repo = new UserRepository();
     RestoreRepository restoreRepository = new RestoreRepository();
     Config config = Config.getConfig();
+    private static final Logger logger = Logger.getLogger(App.class.getName());
 
     @Override
     public void start(Stage stage) throws IOException {
+
+        LogUtil.setupLogger();
+
         try{
             repo.getUserByName("admin");
         } catch (UserNotFoundException e) {
@@ -48,5 +54,7 @@ public class App extends Application {
         } catch (JAXBException e) {
             throw new RuntimeException(e);
         }
+
+        logger.info("Application started.");
     }
 }
