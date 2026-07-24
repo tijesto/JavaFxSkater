@@ -9,6 +9,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public class UserRepository {
     private String get_user_by_name = "select * from korisnik where korisnickoIme = ?";
@@ -54,6 +55,27 @@ public class UserRepository {
                 users.add(user);
             }
             return users;
+        } catch (SQLException e) {
+            throw new RuntimeException(e);
+        }
+    }
+
+    public Optional<User> getUserByNameOptional(String name){
+        try(PreparedStatement ps = DatabaseUtil.getConnection().prepareStatement(get_user_by_name)){
+            ps.setString(1, name);
+            ResultSet rs = ps.executeQuery();
+
+            if (rs.next()) {
+                User user = new User();
+                user.setId(rs.getInt("id"));
+                user.setName(rs.getString("korisnickoIme"));
+                user.setPassword(rs.getString("lozinka"));
+                user.setAdmin(rs.getBoolean("administrator"));
+
+                return Optional.of(user);
+            }
+            return Optional.empty();
+
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }

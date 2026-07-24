@@ -14,6 +14,7 @@ import javafx.stage.Stage;
 
 
 import java.util.Objects;
+import java.util.Optional;
 import java.util.function.Predicate;
 import java.util.logging.Logger;
 
@@ -44,18 +45,20 @@ public class LoginController {
     }
 
     public void handleLogin() {
-        Predicate<User> correctPassword = u -> Objects.equals(user.getPassword(), passwordField.getText());
+        Predicate<User> correctPassword = u -> Objects.equals(u.getPassword(), passwordField.getText());
 
         try {
-            user = userRepository.getUserByName(usernameField.getText());
-            if(correctPassword.test((user))){
-                PrimaryStageUtil.setPrimaryStage((Stage)usernameField.getScene().getWindow());
-                SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.SkaterView), "Skaters");
-            }else{
-                AlertUtil.showError("Error", "Wrong user name or password");
-            }
-        } catch (UserNotFoundException e) {
-            AlertUtil.showError("Error", "User dose not exist");
+            Optional<User> optionalUser = userRepository.getUserByNameOptional(usernameField.getText());
+
+            optionalUser
+                .filter(correctPassword)
+                .ifPresentOrElse(
+                        u -> {
+                            user = u;
+                            PrimaryStageUtil.setPrimaryStage((Stage) usernameField.getScene().getWindow());
+                            SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.SkaterView), "Skaters");
+                            },
+                        () -> AlertUtil.showError("Error", "Wrong username or password"));
         }catch (RuntimeException e){
             System.out.println(e.getMessage());
             AlertUtil.showError("Error" , "Database error");
