@@ -8,6 +8,7 @@ import hr.algebra.projekt2.repositories.BrandRepository;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.Function;
 
 public class JsonParserUtil {
     private JsonParserUtil() {
@@ -20,11 +21,15 @@ public class JsonParserUtil {
             JsonNode root = MAPPER.readTree(json);
             List<Brand> brands = new ArrayList<>();
 
-            for(JsonNode node : root){
+            Function<JsonNode, Brand> brandMap = node -> {
                 Brand brand = new Brand();
                 brand.setName(node.get("naziv").asText());
                 brand.setType(node.get("tip_opreme").asText());
-                brands.add(brand);
+                return brand;
+            };
+
+            for(JsonNode node : root){
+                brands.add(brandMap.apply(node));
             }
 
             return brands;

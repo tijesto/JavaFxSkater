@@ -10,6 +10,7 @@ import java.net.URL;
 import java.time.ZoneId;
 import java.util.Date;
 import java.util.ResourceBundle;
+import java.util.function.Consumer;
 import java.util.logging.Logger;
 
 public class SkaterAddController implements Initializable {
@@ -38,26 +39,30 @@ public class SkaterAddController implements Initializable {
         stanceComboBox.getItems().add("regular");
         stanceComboBox.getItems().add("goofy");
 
-        for(Trick trick : trickRepository.getAll()){
-            tricksListView.getItems().add(trick);
-        }
+        Consumer<Trick> trickConsumer = trick -> tricksListView.getItems().add(trick);
+        Consumer<SkatePark> skateParkConsumer = skatePark -> skateParksListView.getItems().add(skatePark);
+        Consumer<Brand> brandConsumer = brand -> brandsListView.getItems().add(brand);
+        Consumer<Competition>competitionConsumer = competition -> competitionsListView.getItems().add(competition);
+
+        trickRepository.getAll().stream().
+                forEach(trickConsumer);
         tricksListView.getSelectionModel().setSelectionMode(
                 SelectionMode.MULTIPLE);
 
-        for(SkatePark skatepark : skateParkRepository.getAll()){
-            skateParksListView.getItems().add(skatepark);
-        }
-        skateParksListView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
+        skateParkRepository.getAll().stream().
+                forEach(skateParkConsumer);
+        skateParksListView.getSelectionModel().setSelectionMode(
+                SelectionMode.MULTIPLE);
 
-        for(Brand brand : brandRepository.getAll()){
-            brandsListView.getItems().add(brand);
-        }
-        brandsListView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
+        brandRepository.getAll().stream().
+                forEach(brandConsumer);
+        brandsListView.getSelectionModel().setSelectionMode(
+                SelectionMode.MULTIPLE);
 
-        for(Competition competition : competitionRepository.getAll()){
-            competitionsListView.getItems().add(competition);
-        }
-        competitionsListView.getSelectionModel().setSelectionMode(SelectionMode.MULTIPLE);
+        competitionRepository.getAll().stream().
+                forEach(competitionConsumer);
+        competitionsListView.getSelectionModel().setSelectionMode(
+                SelectionMode.MULTIPLE);
     }
 
     public void handleAdd() {

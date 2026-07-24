@@ -14,6 +14,7 @@ import javafx.stage.Stage;
 
 
 import java.util.Objects;
+import java.util.function.Predicate;
 import java.util.logging.Logger;
 
 public class LoginController {
@@ -28,6 +29,7 @@ public class LoginController {
     public void handelRegistration() {
         try{
             userRepository.getUserByName(usernameField.getText());
+            AlertUtil.showError("Error", "User already exists");
         } catch (UserNotFoundException e) {
             userRepository.addUser(new User(usernameField.getText(), passwordField.getText(), false));
 
@@ -42,12 +44,13 @@ public class LoginController {
     }
 
     public void handleLogin() {
+        Predicate<User> correctPassword = u -> Objects.equals(user.getPassword(), passwordField.getText());
+
         try {
             user = userRepository.getUserByName(usernameField.getText());
-            if(Objects.equals(user.getPassword(), passwordField.getText())){
+            if(correctPassword.test((user))){
                 PrimaryStageUtil.setPrimaryStage((Stage)usernameField.getScene().getWindow());
                 SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.SkaterView), "Skaters");
-
             }else{
                 AlertUtil.showError("Error", "Wrong user name or password");
             }

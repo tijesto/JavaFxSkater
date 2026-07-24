@@ -20,9 +20,6 @@ public class TrickRepository implements Repository<Trick> {
             "values (?)";
 
 
-
-
-
     @Override
     public List<Trick> getAll() {
         try(PreparedStatement ps = DatabaseUtil.getConnection().prepareStatement(getAll)){
