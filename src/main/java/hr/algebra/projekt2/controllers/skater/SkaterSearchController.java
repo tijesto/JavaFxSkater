@@ -27,6 +27,10 @@ public class SkaterSearchController implements Initializable {
         try{
             int id = Integer.parseInt(idField.getText());
 
+            if(!skaterRepository.exists(id)){
+                AlertUtil.showError("Error", "Skater not found with id = " + id);
+            }
+
             nameField.setText(skaterRepository.getNameById(id));
 
         } catch (NumberFormatException e){

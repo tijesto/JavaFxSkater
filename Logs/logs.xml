@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-07-24T18:46:43.634393900Z</date>
+  <millis>1784918803634</millis>
+  <nanos>393900</nanos>
+  <sequence>1</sequence>
+  <logger>hr.algebra.projekt2.App</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.App</class>
+  <method>start</method>
+  <thread>40</thread>
+  <message>Application started.</message>
+</record>
+<record>
+  <date>2026-07-24T18:47:04.575827100Z</date>
+  <millis>1784918824575</millis>
+  <nanos>827100</nanos>
+  <sequence>6</sequence>
+  <logger>hr.algebra.projekt2.controllers.trick.TrickAddContoller</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.trick.TrickAddContoller</class>
+  <method>handleAdd</method>
+  <thread>40</thread>
+  <message>Trick added: dfghfdg</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-07-24T18:50:21.890719500Z</date>
+  <millis>1784919021890</millis>
+  <nanos>719500</nanos>
+  <sequence>1</sequence>
+  <logger>hr.algebra.projekt2.App</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.App</class>
+  <method>start</method>
+  <thread>40</thread>
+  <message>Application started.</message>
+</record>
+<record>
+  <date>2026-07-24T18:50:28.691547600Z</date>
+  <millis>1784919028691</millis>
+  <nanos>547600</nanos>
+  <sequence>2</sequence>
+  <logger>hr.algebra.projekt2.controllers.LoginController</logger>
+  <level>WARNING</level>
+  <class>hr.algebra.projekt2.controllers.LoginController</class>
+  <method>lambda$handleLogin$2</method>
+  <thread>40</thread>
+  <message>Login attempt fail. Username entered: admin</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-08-31T12:58:31.813190500Z</date>
+  <millis>1788181111813</millis>
+  <nanos>190500</nanos>
+  <sequence>1</sequence>
+  <logger>hr.algebra.projekt2.App</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.App</class>
+  <method>start</method>
+  <thread>40</thread>
+  <message>Application started.</message>
+</record>
+<record>
+  <date>2026-08-31T12:58:38.571865800Z</date>
+  <millis>1788181118571</millis>
+  <nanos>865800</nanos>
+  <sequence>4</sequence>
+  <logger>hr.algebra.projekt2.controllers.LoginController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.LoginController</class>
+  <method>lambda$handleLogin$1</method>
+  <thread>40</thread>
+  <message>User admin has successfully logged in</message>
+</record>
+<record>
+  <date>2026-08-31T12:59:06.807854600Z</date>
+  <millis>1788181146807</millis>
+  <nanos>854600</nanos>
+  <sequence>12</sequence>
+  <logger>hr.algebra.projekt2.controllers.brand.BrandsAutoAdd</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.brand.BrandsAutoAdd</class>
+  <method>handleAutoAdd</method>
+  <thread>40</thread>
+  <message>Added brands from outside source</message>
+</record>
+<record>
+  <date>2026-08-31T12:59:33.800289100Z</date>
+  <millis>1788181173800</millis>
+  <nanos>289100</nanos>
+  <sequence>17</sequence>
+  <logger>hr.algebra.projekt2.controllers.BackupController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.BackupController</class>
+  <method>handleBackup</method>
+  <thread>40</thread>
+  <message>Backup created</message>
+</record>
+<record>
+  <date>2026-08-31T12:59:37.629027700Z</date>
+  <millis>1788181177629</millis>
+  <nanos>27700</nanos>
+  <sequence>19</sequence>
+  <logger>hr.algebra.projekt2.controllers.RestoreController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.RestoreController</class>
+  <method>handleRestore</method>
+  <thread>40</thread>
+  <message>Data restored from backup</message>
+</record>
+<record>
+  <date>2026-08-31T12:59:46.243454200Z</date>
+  <millis>1788181186243</millis>
+  <nanos>454200</nanos>
+  <sequence>22</sequence>
+  <logger>hr.algebra.projekt2.controllers.DeleteAllController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.DeleteAllController</class>
+  <method>handleDeleteAll</method>
+  <thread>40</thread>
+  <message>Deleted all data</message>
+</record>
+<record>
+  <date>2026-08-31T12:59:52.059865700Z</date>
+  <millis>1788181192059</millis>
+  <nanos>865700</nanos>
+  <sequence>26</sequence>
+  <logger>hr.algebra.projekt2.controllers.RestoreController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.RestoreController</class>
+  <method>handleRestore</method>
+  <thread>40</thread>
+  <message>Data restored from backup</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2026-08-31T13:00:18.919902Z</date>
+  <millis>1788181218919</millis>
+  <nanos>902000</nanos>
+  <sequence>1</sequence>
+  <logger>hr.algebra.projekt2.App</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.App</class>
+  <method>start</method>
+  <thread>40</thread>
+  <message>Application started.</message>
+</record>
+<record>
+  <date>2026-08-31T13:00:22.585792Z</date>
+  <millis>1788181222585</millis>
+  <nanos>792000</nanos>
+  <sequence>2</sequence>
+  <logger>hr.algebra.projekt2.controllers.LoginController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.LoginController</class>
+  <method>handelRegistration</method>
+  <thread>40</thread>
+  <message>New user created: k</message>
+</record>
+<record>
+  <date>2026-08-31T13:00:26.644511400Z</date>
+  <millis>1788181226644</millis>
+  <nanos>511400</nanos>
+  <sequence>5</sequence>
+  <logger>hr.algebra.projekt2.controllers.LoginController</logger>
+  <level>INFO</level>
+  <class>hr.algebra.projekt2.controllers.LoginController</class>
+  <method>lambda$handleLogin$1</method>
+  <thread>40</thread>
+  <message>User k has successfully logged in</message>
+</record>
+</log>

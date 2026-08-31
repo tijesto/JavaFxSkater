@@ -51,12 +51,6 @@
             <location>Barcelona, Španjolska</location>
             <name>European Skate Championship</name>
         </competition>
-        <competition>
-            <date>2026-07-01T00:00:00+02:00</date>
-            <id>4</id>
-            <location>asd</location>
-            <name>sada</name>
-        </competition>
     </competitions>
     <runs>
         <run>
@@ -320,12 +314,6 @@
             <id>1</id>
             <name>admin</name>
             <password>admin</password>
-        </user>
-        <user>
-            <admin>false</admin>
-            <id>2</id>
-            <name>k</name>
-            <password>k</password>
         </user>
     </users>
 </backup>

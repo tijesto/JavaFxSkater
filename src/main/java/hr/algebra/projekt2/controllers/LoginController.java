@@ -57,8 +57,12 @@ public class LoginController {
                             user = u;
                             PrimaryStageUtil.setPrimaryStage((Stage) usernameField.getScene().getWindow());
                             SceneUtil.loadScene(App.class.getResource("fxml/skater/view.fxml"), PrimaryStageUtil.getPrimaryStage(Screens.SkaterView), "Skaters");
+                            logger.info("User " + usernameField.getText() + " has successfully logged in");
                             },
-                        () -> AlertUtil.showError("Error", "Wrong username or password"));
+                        () -> {
+                            AlertUtil.showError("Error", "Wrong username or password");
+                            logger.warning("Login attempt fail. Username entered: " + usernameField.getText());
+                        });
         }catch (RuntimeException e){
             System.out.println(e.getMessage());
             AlertUtil.showError("Error" , "Database error");
